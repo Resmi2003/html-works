@@ -1,0 +1,21 @@
+<html>
+
+<head>
+
+<title>recipe-detail</title>
+
+</head>
+
+<body>
+
+<h1>Vanilla Ice Cream</h1>
+
+<h2>Ingredients</h2>
+<p>Milk,sugar,cream and vanilla essence.</p>
+
+<h2>Steps</h2>
+<p>Mix everything well and keep it in the freezer for few hours.Then take out and serve cold.For 2 people.</p>
+
+</body>
+
+</html>
